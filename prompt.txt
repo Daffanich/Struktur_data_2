@@ -1,0 +1,30 @@
+JAVA
+
+1. saya sedang mempelajari struktur data Singly Linked List pada Java.
+2. saya membutuhkan referensi bacaan yang menjelaskan konsep keterhubungan antar node (node linking), terutama bagaimana setiap node menyimpan referensi ke node berikutnya.
+3. saya ingin memahami mekanisme ini secara konseptual, bukan hanya implementasi kodenya.
+
+4. berikan sumber yang menjelaskan bagaimana proses insert di awal (head), di tengah, dan di akhir pada Singly Linked List bekerja di Java, beserta ilustrasi bagaimana referensi antar node diperbarui saat node baru disisipkan.
+
+5. saya ingin mencari referensi yang menjelaskan mengapa pada Linked List tidak diperlukan pergeseran data seperti pada array, serta bagaimana Linked List tetap menjaga keterurutan data melalui manipulasi referensi (pointer).
+
+6. adakah sumber yang membahas kesalahan umum (seperti null pointer, kehilangan referensi node, atau kesalahan traversal) saat mengatur operasi insert dan delete pada Singly Linked List di Java?
+
+7. saya membutuhkan referensi tentang bagaimana merancang program berbasis menu menggunakan perulangan (looping) dan pemanggilan method pada Java untuk mengelola struktur data Linked List.
+
+8. saya ingin membaca referensi tentang perbedaan cara kerja array statis dengan Linked List, khususnya dalam hal kompleksitas waktu (time complexity) untuk operasi insert dan delete.
+
+9. berikan sumber yang menjelaskan bagaimana proses traversal pada Linked List bekerja, serta bagaimana pencarian elemen dilakukan tanpa akses langsung berbasis indeks.
+
+10. adakah referensi yang membahas kesalahan umum saat mengelola variabel head, count, dan pointer next pada Linked List agar tidak terjadi kehilangan data atau memory leak?
+
+PYTHON
+
+1. Saya sedang mempelajari struktur data Singly Linked List pada Python tanpa menggunakan struktur list bawaan.
+2. Saya membutuhkan referensi yang menjelaskan konsep dasar node dan bagaimana referensi (next) bekerja untuk menghubungkan antar node secara konseptual.
+
+3. Berikan sumber yang menjelaskan bagaimana proses insert dan delete pada awal dan tengah Linked List di Python dilakukan melalui manipulasi referensi, bukan pergeseran data seperti pada array.
+
+4. Saya ingin mencari referensi yang membahas perbedaan efisiensi operasi insert dan delete antara Linked List dan list bawaan Python (list), khususnya dalam kompleksitas waktu.
+
+5. Adakah sumber yang membahas kesalahan umum dalam implementasi Linked List di Python, seperti kehilangan referensi node, kesalahan update head, atau inkonsistensi variabel penghitung jumlah data (count)?
