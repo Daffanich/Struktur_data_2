@@ -40,7 +40,7 @@ README.md: Dokumentasi tugas.
 Demo Program
 Anda dapat melihat simulasi dan penjelasan cara kerja program melalui tautan video berikut:
 
-Link YouTube: [buat link yt]
+Link YouTube: [(https://youtube.com/watch?v=Si4JfogHnck&feature=shared)]
 
 Penggunaan AI
 Program ini dikembangkan dengan bantuan Gemini AI (Google).
